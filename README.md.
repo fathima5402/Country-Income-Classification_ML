@@ -1,0 +1,82 @@
+# Classifying Countries into Lower-Income and Higher-Income Groups Using Machine Learning
+
+## Project Overview
+
+This project examines whether economic and development indicators can be used to classify countries and economies into lower-income and higher-income groups using machine learning algorithms.
+
+The analysis uses World Bank income classifications and World Development Indicators for 2022.
+
+**Research Question:** To what extent can economic and development indicators be used to classify countries into lower-income and higher-income groups using machine learning algorithms?
+
+## Dataset
+
+- **Source:** World Bank
+- **Number of economies:** 217
+- **Explanatory variables:** 7 economic and development indicators
+- **Target variable:** Binary income classification
+  - Class 0: Low-income and lower-middle-income economies
+  - Class 1: Upper-middle-income and high-income economies
+
+### Indicators Used
+
+1. Life expectancy
+2. Access to electricity
+3. Internet usage
+4. Trade as a percentage of GDP
+5. Agriculture value added as a percentage of GDP
+6. Inflation
+7. Urban population
+
+## Methodology
+
+The project follows these steps:
+
+1. Data collection using the World Bank API.
+2. Data cleaning and merging.
+3. Handling missing values using median imputation.
+4. Exploratory data analysis.
+5. Stratified 80:20 train-test split.
+6. Training and evaluation of three machine learning models.
+7. Five-fold stratified cross-validation.
+8. Feature importance analysis.
+
+### Machine Learning Models
+
+- Logistic Regression
+- Random Forest
+- Decision Tree
+
+## Results
+
+| Model | Test Accuracy | ROC-AUC |
+|---|---:|---:|
+| Logistic Regression | 88.64% | 0.9442 |
+| Random Forest | 81.82% | 0.9163 |
+| Decision Tree | 84.09% | 0.8571 |
+
+Logistic Regression achieved the highest test accuracy and ROC-AUC among the three models.
+
+The Random Forest feature importance analysis identified agriculture value added, electricity access and life expectancy as the three most important predictive indicators.
+
+## Tools and Technologies
+
+- Python
+- Google Colab
+- Pandas and NumPy
+- Scikit-learn
+- Matplotlib and Seaborn
+- World Bank API
+
+## Repository Contents
+
+- Project ZIP archive containing the research outputs and supporting files.
+- World Bank historical income classification dataset.
+- Research paper and project documentation.
+
+## Limitations
+
+The analysis is based on a single year's development indicators and a binary income classification. The results identify predictive relationships and should not be interpreted as evidence of causation.
+
+## Author
+
+MA Economics Student | Development Economics Capstone Project | 2026
